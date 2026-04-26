@@ -1,0 +1,464 @@
+{
+  "resources": [
+    {
+      "id": "python-official-tutorial",
+      "title": "The Official Python Tutorial",
+      "type": "docs",
+      "url": "https://docs.python.org/3/tutorial/",
+      "duration_hours": 8,
+      "skill_tags": ["python"],
+      "difficulty": "beginner",
+      "reason": "The canonical, free reference for Python language fundamentals straight from the maintainers."
+    },
+    {
+      "id": "python-realpython-asyncio",
+      "title": "Async IO in Python — Real Python",
+      "type": "tutorial",
+      "url": "https://realpython.com/async-io-python/",
+      "duration_hours": 3,
+      "skill_tags": ["python", "asyncio"],
+      "difficulty": "intermediate",
+      "reason": "Deep practical walk-through of asyncio, the most common Python interview/depth topic after typing."
+    },
+    {
+      "id": "python-pytest-docs",
+      "title": "pytest — Getting Started",
+      "type": "docs",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "duration_hours": 2,
+      "skill_tags": ["python", "testing"],
+      "difficulty": "beginner",
+      "reason": "Standard testing framework — core skill expected in any Python role."
+    },
+    {
+      "id": "ts-handbook",
+      "title": "TypeScript Handbook",
+      "type": "docs",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "duration_hours": 6,
+      "skill_tags": ["typescript"],
+      "difficulty": "beginner",
+      "reason": "Most direct way to learn TS types, generics and inference correctly the first time."
+    },
+    {
+      "id": "ts-total-typescript-free",
+      "title": "Total TypeScript — Beginner's Tutorial (free)",
+      "type": "course",
+      "url": "https://www.totaltypescript.com/tutorials/beginners-typescript",
+      "duration_hours": 4,
+      "skill_tags": ["typescript"],
+      "difficulty": "beginner",
+      "reason": "Hands-on TypeScript exercises that build real intuition for types and inference."
+    },
+    {
+      "id": "react-new-docs",
+      "title": "React — Learn React",
+      "type": "docs",
+      "url": "https://react.dev/learn",
+      "duration_hours": 8,
+      "skill_tags": ["react"],
+      "difficulty": "beginner",
+      "reason": "The new React docs are the definitive, hooks-first introduction with interactive examples."
+    },
+    {
+      "id": "react-patterns-kentcdodds",
+      "title": "Epic React Patterns Cheatsheet",
+      "type": "tutorial",
+      "url": "https://kentcdodds.com/blog/application-state-management-with-react",
+      "duration_hours": 1,
+      "skill_tags": ["react"],
+      "difficulty": "intermediate",
+      "reason": "Battle-tested patterns for state management — a classic intermediate/advanced topic."
+    },
+    {
+      "id": "nextjs-app-router-tutorial",
+      "title": "Next.js App Router — Learn",
+      "type": "course",
+      "url": "https://nextjs.org/learn",
+      "duration_hours": 6,
+      "skill_tags": ["nextjs", "react"],
+      "difficulty": "intermediate",
+      "reason": "Official guided project covering App Router, RSC, server actions and deployment."
+    },
+    {
+      "id": "tailwind-docs",
+      "title": "Tailwind CSS Documentation",
+      "type": "docs",
+      "url": "https://tailwindcss.com/docs/installation",
+      "duration_hours": 3,
+      "skill_tags": ["tailwind"],
+      "difficulty": "beginner",
+      "reason": "Tailwind's docs double as a class catalog you'll keep open while you build."
+    },
+    {
+      "id": "node-docs",
+      "title": "Node.js Learn",
+      "type": "docs",
+      "url": "https://nodejs.org/en/learn",
+      "duration_hours": 5,
+      "skill_tags": ["nodejs"],
+      "difficulty": "beginner",
+      "reason": "Free, official Node.js learning hub covering event loop, streams, modules."
+    },
+    {
+      "id": "fastapi-docs",
+      "title": "FastAPI Tutorial — User Guide",
+      "type": "docs",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "duration_hours": 6,
+      "skill_tags": ["fastapi", "python"],
+      "difficulty": "beginner",
+      "reason": "FastAPI's tutorial is unusually high-quality and covers DI, validation, async and OpenAPI."
+    },
+    {
+      "id": "fastapi-advanced",
+      "title": "FastAPI — Advanced User Guide",
+      "type": "docs",
+      "url": "https://fastapi.tiangolo.com/advanced/",
+      "duration_hours": 4,
+      "skill_tags": ["fastapi"],
+      "difficulty": "intermediate",
+      "reason": "Background tasks, websockets and middleware patterns expected of mid/senior backend devs."
+    },
+    {
+      "id": "django-tutorial",
+      "title": "Writing your first Django app",
+      "type": "tutorial",
+      "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+      "duration_hours": 5,
+      "skill_tags": ["django", "python"],
+      "difficulty": "beginner",
+      "reason": "Builds a complete Django app end-to-end and explains the ORM and admin patterns."
+    },
+    {
+      "id": "sql-mode-analytics",
+      "title": "Mode SQL Tutorial",
+      "type": "course",
+      "url": "https://mode.com/sql-tutorial",
+      "duration_hours": 6,
+      "skill_tags": ["sql"],
+      "difficulty": "beginner",
+      "reason": "Free hands-on SQL course used by analytics teams to ramp up new engineers."
+    },
+    {
+      "id": "use-the-index-luke",
+      "title": "Use The Index, Luke! — SQL Indexing & Tuning",
+      "type": "docs",
+      "url": "https://use-the-index-luke.com/",
+      "duration_hours": 4,
+      "skill_tags": ["sql", "postgres"],
+      "difficulty": "intermediate",
+      "reason": "Best free resource for the indexing intuition that real production work demands."
+    },
+    {
+      "id": "postgres-tutorial",
+      "title": "PostgreSQL Tutorial",
+      "type": "tutorial",
+      "url": "https://www.postgresqltutorial.com/",
+      "duration_hours": 5,
+      "skill_tags": ["postgres", "sql"],
+      "difficulty": "beginner",
+      "reason": "Comprehensive, free Postgres reference and exercises (window functions, CTEs, JSONB)."
+    },
+    {
+      "id": "mongo-university",
+      "title": "MongoDB University — Free Courses",
+      "type": "course",
+      "url": "https://learn.mongodb.com/",
+      "duration_hours": 6,
+      "skill_tags": ["mongodb"],
+      "difficulty": "beginner",
+      "reason": "Free official MongoDB courses with labs and certifications."
+    },
+    {
+      "id": "redis-university",
+      "title": "Redis University",
+      "type": "course",
+      "url": "https://university.redis.com/",
+      "duration_hours": 5,
+      "skill_tags": ["redis"],
+      "difficulty": "beginner",
+      "reason": "Free Redis courses covering caching patterns, pub/sub, streams."
+    },
+    {
+      "id": "docker-getting-started",
+      "title": "Docker — Get Started",
+      "type": "docs",
+      "url": "https://docs.docker.com/get-started/",
+      "duration_hours": 3,
+      "skill_tags": ["docker"],
+      "difficulty": "beginner",
+      "reason": "Smallest viable Docker path: build, run, compose — exactly what you need on the job."
+    },
+    {
+      "id": "play-with-docker",
+      "title": "Play with Docker — Browser Labs",
+      "type": "exercise",
+      "url": "https://labs.play-with-docker.com/",
+      "duration_hours": 2,
+      "skill_tags": ["docker"],
+      "difficulty": "beginner",
+      "reason": "Free browser sandboxes to build muscle memory for docker commands."
+    },
+    {
+      "id": "k8s-tutorials",
+      "title": "Kubernetes — Official Tutorials",
+      "type": "tutorial",
+      "url": "https://kubernetes.io/docs/tutorials/",
+      "duration_hours": 6,
+      "skill_tags": ["kubernetes", "docker"],
+      "difficulty": "intermediate",
+      "reason": "Official guided tutorials including Kubernetes Basics interactive course."
+    },
+    {
+      "id": "aws-skill-builder",
+      "title": "AWS Skill Builder — Cloud Practitioner",
+      "type": "course",
+      "url": "https://skillbuilder.aws/",
+      "duration_hours": 8,
+      "skill_tags": ["aws"],
+      "difficulty": "beginner",
+      "reason": "Free AWS digital training including Cloud Practitioner Essentials."
+    },
+    {
+      "id": "google-cloud-skills-boost",
+      "title": "Google Cloud Skills Boost (free monthly credits)",
+      "type": "course",
+      "url": "https://www.cloudskillsboost.google/",
+      "duration_hours": 8,
+      "skill_tags": ["gcp"],
+      "difficulty": "beginner",
+      "reason": "Free hands-on labs for GCP fundamentals (Cloud Run, BigQuery, GKE)."
+    },
+    {
+      "id": "terraform-getting-started",
+      "title": "Terraform — Get Started Tutorials",
+      "type": "tutorial",
+      "url": "https://developer.hashicorp.com/terraform/tutorials",
+      "duration_hours": 4,
+      "skill_tags": ["terraform"],
+      "difficulty": "beginner",
+      "reason": "Provider-by-provider walkthroughs from HashiCorp themselves."
+    },
+    {
+      "id": "git-pro-book",
+      "title": "Pro Git (free book)",
+      "type": "docs",
+      "url": "https://git-scm.com/book/en/v2",
+      "duration_hours": 6,
+      "skill_tags": ["git"],
+      "difficulty": "beginner",
+      "reason": "The most thorough free Git reference, including rebasing and internals."
+    },
+    {
+      "id": "github-actions-quickstart",
+      "title": "GitHub Actions — Quickstart",
+      "type": "docs",
+      "url": "https://docs.github.com/en/actions/quickstart",
+      "duration_hours": 2,
+      "skill_tags": ["cicd", "git"],
+      "difficulty": "beginner",
+      "reason": "Fastest way to ship a working CI pipeline today."
+    },
+    {
+      "id": "rest-api-tutorial",
+      "title": "REST API Tutorial",
+      "type": "tutorial",
+      "url": "https://restfulapi.net/",
+      "duration_hours": 3,
+      "skill_tags": ["rest"],
+      "difficulty": "beginner",
+      "reason": "Concise reference for REST conventions, status codes and versioning."
+    },
+    {
+      "id": "graphql-howtographql",
+      "title": "How to GraphQL",
+      "type": "course",
+      "url": "https://www.howtographql.com/",
+      "duration_hours": 4,
+      "skill_tags": ["graphql"],
+      "difficulty": "beginner",
+      "reason": "Vendor-neutral, hands-on GraphQL fundamentals course (free)."
+    },
+    {
+      "id": "fast-ai-practical",
+      "title": "fast.ai — Practical Deep Learning for Coders",
+      "type": "course",
+      "url": "https://course.fast.ai/",
+      "duration_hours": 30,
+      "skill_tags": ["machine-learning", "deep-learning", "pytorch"],
+      "difficulty": "intermediate",
+      "reason": "World-class free DL course that gets you to working models fast."
+    },
+    {
+      "id": "ml-andrew-ng",
+      "title": "Machine Learning Specialization (audit) — Andrew Ng",
+      "type": "course",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "duration_hours": 30,
+      "skill_tags": ["machine-learning"],
+      "difficulty": "beginner",
+      "reason": "Foundational ML intuition — auditable for free."
+    },
+    {
+      "id": "pytorch-60min",
+      "title": "PyTorch — Deep Learning with PyTorch: A 60 Minute Blitz",
+      "type": "tutorial",
+      "url": "https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html",
+      "duration_hours": 1,
+      "skill_tags": ["pytorch", "deep-learning"],
+      "difficulty": "beginner",
+      "reason": "The fastest credible introduction to PyTorch tensors, autograd and training loops."
+    },
+    {
+      "id": "huggingface-llm-course",
+      "title": "Hugging Face LLM Course",
+      "type": "course",
+      "url": "https://huggingface.co/learn/llm-course",
+      "duration_hours": 12,
+      "skill_tags": ["llm", "deep-learning"],
+      "difficulty": "intermediate",
+      "reason": "Modern, free course covering tokenizers, transformers, fine-tuning and evals."
+    },
+    {
+      "id": "openai-cookbook",
+      "title": "OpenAI Cookbook",
+      "type": "tutorial",
+      "url": "https://cookbook.openai.com/",
+      "duration_hours": 6,
+      "skill_tags": ["llm", "rag", "embeddings"],
+      "difficulty": "intermediate",
+      "reason": "Production patterns: function calling, RAG, evals, structured output."
+    },
+    {
+      "id": "rag-anthropic-guide",
+      "title": "Anthropic — Build with Claude (RAG, tools, agents)",
+      "type": "docs",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/overview",
+      "duration_hours": 4,
+      "skill_tags": ["llm", "rag"],
+      "difficulty": "intermediate",
+      "reason": "Vendor-neutral mental model for building RAG and agents reliably."
+    },
+    {
+      "id": "langchain-academy",
+      "title": "LangChain Academy (free intro courses)",
+      "type": "course",
+      "url": "https://academy.langchain.com/",
+      "duration_hours": 5,
+      "skill_tags": ["langchain", "llm", "rag"],
+      "difficulty": "intermediate",
+      "reason": "Hands-on intro to LangGraph and LangChain agent patterns."
+    },
+    {
+      "id": "faiss-getting-started",
+      "title": "FAISS — Getting Started",
+      "type": "docs",
+      "url": "https://faiss.ai/index.html",
+      "duration_hours": 2,
+      "skill_tags": ["vector-db", "embeddings"],
+      "difficulty": "intermediate",
+      "reason": "FAISS is the standard CPU-friendly vector index for small/medium RAG systems."
+    },
+    {
+      "id": "system-design-primer",
+      "title": "The System Design Primer (GitHub)",
+      "type": "docs",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "duration_hours": 20,
+      "skill_tags": ["system-design"],
+      "difficulty": "intermediate",
+      "reason": "200k-star community reference covering load balancers, caching, sharding, queues."
+    },
+    {
+      "id": "designing-data-intensive",
+      "title": "Designing Data-Intensive Applications — Companion Slides",
+      "type": "docs",
+      "url": "https://dataintensive.net/",
+      "duration_hours": 2,
+      "skill_tags": ["system-design", "data-engineering"],
+      "difficulty": "advanced",
+      "reason": "Free chapter outlines and references to the canonical distributed systems book."
+    },
+    {
+      "id": "neetcode-roadmap",
+      "title": "NeetCode 150 — Practice Roadmap",
+      "type": "exercise",
+      "url": "https://neetcode.io/roadmap",
+      "duration_hours": 40,
+      "skill_tags": ["data-structures"],
+      "difficulty": "intermediate",
+      "reason": "Curated DSA practice with patterns — ideal interview prep."
+    },
+    {
+      "id": "leetcode-explore",
+      "title": "LeetCode Explore — Free Cards",
+      "type": "exercise",
+      "url": "https://leetcode.com/explore/",
+      "duration_hours": 20,
+      "skill_tags": ["data-structures"],
+      "difficulty": "beginner",
+      "reason": "Hand-picked free study cards for arrays, strings, trees, graphs, DP."
+    },
+    {
+      "id": "testing-javascript",
+      "title": "Testing JavaScript (free articles)",
+      "type": "docs",
+      "url": "https://kentcdodds.com/blog?q=testing",
+      "duration_hours": 3,
+      "skill_tags": ["testing", "javascript", "react"],
+      "difficulty": "intermediate",
+      "reason": "Pragmatic, opinionated essays on what to test and how — saves hours of guessing."
+    },
+    {
+      "id": "mlops-zoomcamp",
+      "title": "MLOps Zoomcamp (free)",
+      "type": "course",
+      "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+      "duration_hours": 25,
+      "skill_tags": ["mlops", "machine-learning"],
+      "difficulty": "intermediate",
+      "reason": "End-to-end MLOps project: tracking, deployment, monitoring."
+    },
+    {
+      "id": "data-eng-zoomcamp",
+      "title": "Data Engineering Zoomcamp (free)",
+      "type": "course",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "duration_hours": 30,
+      "skill_tags": ["data-engineering", "sql", "kafka"],
+      "difficulty": "intermediate",
+      "reason": "Project-driven data engineering course covering Airflow, dbt, Spark, Kafka."
+    },
+    {
+      "id": "kafka-confluent-101",
+      "title": "Apache Kafka 101 — Confluent",
+      "type": "course",
+      "url": "https://developer.confluent.io/courses/apache-kafka/events/",
+      "duration_hours": 4,
+      "skill_tags": ["kafka", "data-engineering"],
+      "difficulty": "beginner",
+      "reason": "Concise, free Kafka fundamentals course straight from Confluent."
+    },
+    {
+      "id": "tech-interview-handbook",
+      "title": "Tech Interview Handbook",
+      "type": "docs",
+      "url": "https://www.techinterviewhandbook.org/",
+      "duration_hours": 8,
+      "skill_tags": ["data-structures", "system-design", "communication"],
+      "difficulty": "beginner",
+      "reason": "Pragmatic, opinionated interview prep — including behavioral and resume guidance."
+    },
+    {
+      "id": "google-eng-practices",
+      "title": "Google Engineering Practices Documentation",
+      "type": "docs",
+      "url": "https://google.github.io/eng-practices/",
+      "duration_hours": 2,
+      "skill_tags": ["communication", "testing"],
+      "difficulty": "intermediate",
+      "reason": "How a top org thinks about code review and engineering hygiene."
+    }
+  ]
+}

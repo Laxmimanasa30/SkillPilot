@@ -1,0 +1,308 @@
+{
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "language",
+      "aliases": ["py", "python3", "python 3", "cpython"],
+      "adjacent": ["fastapi", "django", "flask", "pandas", "numpy", "pytest", "asyncio"],
+      "depth_signals": ["decorators", "asyncio", "metaclass", "typing", "pytest", "context manager"]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "language",
+      "aliases": ["js", "ecmascript", "es6", "es2015"],
+      "adjacent": ["typescript", "react", "nodejs", "nextjs", "vue"],
+      "depth_signals": ["closures", "promises", "async/await", "event loop", "prototype"]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "aliases": ["ts"],
+      "adjacent": ["javascript", "react", "nextjs", "nodejs"],
+      "depth_signals": ["generics", "discriminated union", "conditional types", "infer", "strict mode"]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "frontend",
+      "aliases": ["reactjs", "react.js"],
+      "adjacent": ["nextjs", "typescript", "redux", "tailwind", "react query"],
+      "depth_signals": ["hooks", "useeffect", "context", "suspense", "server components", "memoization"]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "category": "frontend",
+      "aliases": ["next", "next.js", "next js"],
+      "adjacent": ["react", "typescript", "tailwind", "vercel", "trpc"],
+      "depth_signals": ["app router", "server components", "ssr", "isr", "middleware", "edge runtime"]
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "aliases": ["tailwindcss", "tailwind css"],
+      "adjacent": ["react", "nextjs", "shadcn", "css"],
+      "depth_signals": ["jit", "custom theme", "plugins", "@apply"]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "backend",
+      "aliases": ["node", "node.js"],
+      "adjacent": ["express", "typescript", "javascript", "nestjs"],
+      "depth_signals": ["event loop", "streams", "cluster", "worker_threads", "npm"]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "backend",
+      "aliases": ["fast api"],
+      "adjacent": ["python", "pydantic", "uvicorn", "sqlalchemy", "starlette"],
+      "depth_signals": ["dependency injection", "background tasks", "websockets", "openapi", "middleware"]
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "category": "backend",
+      "aliases": ["django framework"],
+      "adjacent": ["python", "drf", "postgres", "celery"],
+      "depth_signals": ["orm", "signals", "middleware", "drf serializers", "celery"]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "data",
+      "aliases": ["structured query language"],
+      "adjacent": ["postgres", "mysql", "sqlite", "query optimization"],
+      "depth_signals": ["window functions", "cte", "indexes", "explain plan", "joins"]
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "category": "data",
+      "aliases": ["postgresql", "psql", "pg"],
+      "adjacent": ["sql", "sqlalchemy", "prisma", "supabase"],
+      "depth_signals": ["jsonb", "indexes", "explain analyze", "ctes", "partitioning"]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "data",
+      "aliases": ["mongo"],
+      "adjacent": ["nosql", "mongoose", "atlas"],
+      "depth_signals": ["aggregation", "indexes", "sharding", "replica set"]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "data",
+      "aliases": ["redis cache"],
+      "adjacent": ["caching", "celery", "pubsub"],
+      "depth_signals": ["pub/sub", "streams", "lua", "ttl", "cluster"]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "devops",
+      "aliases": ["docker container", "containerization"],
+      "adjacent": ["kubernetes", "ci/cd", "compose"],
+      "depth_signals": ["multi-stage build", "compose", "networks", "volumes", "buildkit"]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "devops",
+      "aliases": ["k8s", "kube"],
+      "adjacent": ["docker", "helm", "istio", "argocd"],
+      "depth_signals": ["operators", "crds", "helm", "ingress", "rbac", "service mesh"]
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "cloud",
+      "aliases": ["amazon web services"],
+      "adjacent": ["gcp", "azure", "terraform", "cloudwatch"],
+      "depth_signals": ["iam", "vpc", "ec2", "lambda", "cloudformation", "s3"]
+    },
+    {
+      "id": "gcp",
+      "name": "Google Cloud",
+      "category": "cloud",
+      "aliases": ["gcp", "google cloud platform"],
+      "adjacent": ["aws", "kubernetes", "terraform"],
+      "depth_signals": ["gke", "bigquery", "cloud run", "pubsub", "iam"]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "category": "devops",
+      "aliases": ["tf", "iac"],
+      "adjacent": ["aws", "gcp", "ansible"],
+      "depth_signals": ["modules", "state", "workspaces", "providers"]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "tools",
+      "aliases": ["github", "gitlab", "version control"],
+      "adjacent": ["ci/cd", "github actions"],
+      "depth_signals": ["rebase", "cherry-pick", "bisect", "submodules"]
+    },
+    {
+      "id": "cicd",
+      "name": "CI/CD",
+      "category": "devops",
+      "aliases": ["ci", "cd", "continuous integration", "continuous delivery", "github actions", "gitlab ci"],
+      "adjacent": ["docker", "kubernetes", "terraform"],
+      "depth_signals": ["pipelines", "artifacts", "matrix builds", "caching"]
+    },
+    {
+      "id": "rest",
+      "name": "REST APIs",
+      "category": "backend",
+      "aliases": ["rest api", "restful", "http api"],
+      "adjacent": ["fastapi", "express", "graphql"],
+      "depth_signals": ["versioning", "pagination", "rate limiting", "openapi"]
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "category": "backend",
+      "aliases": ["gql"],
+      "adjacent": ["apollo", "rest", "nestjs"],
+      "depth_signals": ["resolvers", "dataloader", "schema stitching", "subscriptions"]
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "category": "ai",
+      "aliases": ["ml", "machine-learning", "applied ml"],
+      "adjacent": ["python", "pytorch", "scikit-learn", "deep learning", "mlops"],
+      "depth_signals": ["cross validation", "feature engineering", "regularization", "hyperparameter tuning"]
+    },
+    {
+      "id": "deep-learning",
+      "name": "Deep Learning",
+      "category": "ai",
+      "aliases": ["dl", "neural networks"],
+      "adjacent": ["pytorch", "tensorflow", "transformers", "machine learning"],
+      "depth_signals": ["backpropagation", "attention", "transformers", "fine-tuning"]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "category": "ai",
+      "aliases": ["torch"],
+      "adjacent": ["deep learning", "huggingface", "lightning"],
+      "depth_signals": ["autograd", "ddp", "torch.compile", "custom dataloader"]
+    },
+    {
+      "id": "llm",
+      "name": "LLMs / GenAI",
+      "category": "ai",
+      "aliases": ["large language models", "genai", "generative ai", "gpt", "openai api"],
+      "adjacent": ["rag", "embeddings", "langchain", "vector database", "prompt engineering"],
+      "depth_signals": ["function calling", "rag", "evals", "prompt engineering", "fine-tuning", "agents"]
+    },
+    {
+      "id": "rag",
+      "name": "Retrieval-Augmented Generation",
+      "category": "ai",
+      "aliases": ["rag", "retrieval augmented generation"],
+      "adjacent": ["llm", "embeddings", "vector database", "langchain"],
+      "depth_signals": ["chunking", "reranking", "hybrid search", "evals"]
+    },
+    {
+      "id": "embeddings",
+      "name": "Embeddings",
+      "category": "ai",
+      "aliases": ["vector embeddings", "sentence embeddings"],
+      "adjacent": ["rag", "vector database", "llm", "faiss"],
+      "depth_signals": ["cosine similarity", "ann", "dimensionality"]
+    },
+    {
+      "id": "vector-db",
+      "name": "Vector Databases",
+      "category": "ai",
+      "aliases": ["vector database", "faiss", "pinecone", "weaviate", "chroma", "qdrant"],
+      "adjacent": ["embeddings", "rag", "llm"],
+      "depth_signals": ["hnsw", "ivf", "metadata filtering", "hybrid search"]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain / LlamaIndex",
+      "category": "ai",
+      "aliases": ["langchain", "llamaindex", "langgraph"],
+      "adjacent": ["llm", "rag", "agents"],
+      "depth_signals": ["chains", "agents", "tool use", "memory"]
+    },
+    {
+      "id": "system-design",
+      "name": "System Design",
+      "category": "fundamentals",
+      "aliases": ["distributed systems", "architecture", "high level design"],
+      "adjacent": ["microservices", "kafka", "redis", "cap theorem"],
+      "depth_signals": ["sharding", "consistency", "load balancing", "queues", "consensus"]
+    },
+    {
+      "id": "data-structures",
+      "name": "Data Structures & Algorithms",
+      "category": "fundamentals",
+      "aliases": ["dsa", "algorithms", "data structures"],
+      "adjacent": ["leetcode", "competitive programming"],
+      "depth_signals": ["dynamic programming", "graph algorithms", "tries", "amortized analysis"]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "category": "fundamentals",
+      "aliases": ["unit testing", "integration testing", "tdd", "pytest", "jest"],
+      "adjacent": ["pytest", "jest", "playwright", "cicd"],
+      "depth_signals": ["mocks", "fixtures", "coverage", "property-based testing"]
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps",
+      "category": "ai",
+      "aliases": ["ml ops", "model ops"],
+      "adjacent": ["docker", "kubernetes", "mlflow", "airflow", "machine learning"],
+      "depth_signals": ["model registry", "feature store", "monitoring", "ab testing"]
+    },
+    {
+      "id": "data-engineering",
+      "name": "Data Engineering",
+      "category": "data",
+      "aliases": ["etl", "data pipeline", "airflow", "spark", "dbt"],
+      "adjacent": ["sql", "python", "kafka", "snowflake"],
+      "depth_signals": ["batch processing", "streaming", "schema evolution", "orchestration"]
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "category": "data",
+      "aliases": ["apache kafka"],
+      "adjacent": ["streaming", "data engineering", "redis"],
+      "depth_signals": ["partitions", "consumer groups", "exactly-once", "kstreams"]
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "category": "soft",
+      "aliases": ["written communication", "stakeholder management"],
+      "adjacent": ["leadership", "documentation"],
+      "depth_signals": ["technical writing", "demos", "tradeoff analysis"]
+    },
+    {
+      "id": "product-thinking",
+      "name": "Product Thinking",
+      "category": "soft",
+      "aliases": ["product sense", "product mindset"],
+      "adjacent": ["user research", "metrics", "prd"],
+      "depth_signals": ["north star metrics", "experimentation", "user interviews"]
+    }
+  ]
+}

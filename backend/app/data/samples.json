@@ -1,0 +1,28 @@
+{
+  "samples": [
+    {
+      "id": "ai-engineer",
+      "label": "AI Engineer (RAG)",
+      "experience_level": "mid",
+      "target_role": "AI Engineer",
+      "job_description": "We are hiring an AI Engineer to design and ship production-grade LLM features. You will build retrieval-augmented generation (RAG) systems on top of our knowledge base, design evals, and integrate with our Python backend. Requirements: strong Python, hands-on experience with LLM APIs (OpenAI/Anthropic), embeddings and vector databases (FAISS/Pinecone/Qdrant), prompt engineering, FastAPI, basic MLOps (Docker, CI/CD), and comfort writing tests. Nice to have: LangChain/LangGraph, observability for LLMs, fine-tuning experience, AWS or GCP.",
+      "resume": "Aanya Sharma — Software Engineer (3 years)\n\nExperience\n- Acme Analytics (2022 — present): Built internal search over 200k support tickets using Python, FastAPI and Postgres. Implemented an embeddings-based semantic search prototype with sentence-transformers and a NumPy ANN index, reducing 'no useful result' queries by 38%. Wrote pytest suites with >80% coverage and shipped via GitHub Actions.\n- TutorBox (2021 — 2022): React + TypeScript frontend for an EdTech platform. Built reusable component library and integrated REST APIs.\n\nProjects\n- Talk-to-your-PDFs: hobby RAG app using OpenAI API, chunking and a simple in-memory vector store. Wrote my own re-ranker on top of cosine similarity.\n- ML class project: trained a small CNN in PyTorch for image classification, ~91% test accuracy on CIFAR-10.\n\nSkills (self-reported)\n- Python, FastAPI, Postgres, Git, Docker (basic), pytest, REST, some PyTorch, embeddings, OpenAI API.\n\nEducation\n- B.Tech Computer Science, 2021."
+    },
+    {
+      "id": "frontend-engineer",
+      "label": "Senior Frontend Engineer",
+      "experience_level": "senior",
+      "target_role": "Senior Frontend Engineer",
+      "job_description": "Senior Frontend Engineer to lead our Next.js App Router migration. You will drive architecture for a design system on top of Tailwind CSS and shadcn/ui, mentor mid-level engineers, and partner with product on complex flows. Requirements: 5+ years of React in production, deep TypeScript, Next.js 14 App Router (RSC, server actions, streaming), Tailwind, accessibility, performance budgets, testing (Jest/Playwright). Nice to have: design systems, animation (Framer Motion), GraphQL.",
+      "resume": "Diego Martinez — Frontend Engineer (5 years)\n\nExperience\n- Northwind (2021 — present): Tech lead on the merchant dashboard (React + TypeScript). Migrated 60+ screens to a shared design system. Introduced React Query and reduced average load time from 3.4s to 1.1s with code-splitting and memoization. Owned Playwright e2e suite (~400 tests).\n- Brightline (2019 — 2021): Built a customer onboarding flow with React, Redux and SCSS modules. Shipped accessibility improvements across the app (axe score 78 → 96).\n\nProjects\n- Open-source: contributor to a popular React form library (12 PRs merged).\n- Personal: Side project marketing site built with Next.js (Pages Router) and Tailwind.\n\nSkills (self-reported)\n- React, TypeScript (advanced), Next.js (Pages Router), Redux, React Query, Tailwind CSS, Jest, Playwright, GraphQL (Apollo), CSS architecture, accessibility.\n\nEducation\n- B.S. Computer Science, 2019."
+    },
+    {
+      "id": "data-platform",
+      "label": "Data Platform Engineer",
+      "experience_level": "mid",
+      "target_role": "Data Platform Engineer",
+      "job_description": "Data Platform Engineer to scale our analytics and ML data infrastructure. You will own ingestion, transformation and serving layers across batch and streaming. Requirements: strong SQL, Python, Airflow or Dagster, dbt, Spark or BigQuery, Kafka, Docker, AWS/GCP, infra-as-code (Terraform), and an instinct for data modeling. Nice to have: MLOps, feature stores, data contracts.",
+      "resume": "Priya Iyer — Backend / Data Engineer (4 years)\n\nExperience\n- Lumen Health (2022 — present): Built nightly ETL across 30+ sources using Python, Airflow and Postgres. Modeled the analytics warehouse and led a migration from Redshift to Snowflake, cutting query costs ~40%. Wrote integration tests with pytest and deployed via GitHub Actions + Terraform.\n- Quanta (2020 — 2022): Backend engineer on a payments platform. Designed REST APIs in Django, Postgres schemas with proper indexing, and Redis-backed caching.\n\nProjects\n- Streaming side project with Kafka + Python consumers writing to Postgres, with consumer-group failover.\n- Authored an internal style guide for SQL and dbt models.\n\nSkills (self-reported)\n- Python, SQL (advanced), Postgres, Snowflake, Airflow, dbt, Kafka (intermediate), Redis, Docker, Terraform (basic), AWS (S3, ECS, IAM).\n\nEducation\n- M.S. Information Systems, 2020."
+    }
+  ]
+}
